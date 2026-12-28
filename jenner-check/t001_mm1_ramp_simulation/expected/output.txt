@@ -1,0 +1,622 @@
+                                   Histogram of Queue Size for Current Ramp (2 Lanes)                                  1
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Time
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     49.5    Sum Observations          4950
+                            Std Deviation       29.011492    Variance            841.666667
+                            Skewness                    0    Kurtosis                  -1.2
+                            Uncorrected SS         328350    Corrected SS             83325
+                            Coeff Variation    58.6090747    Std Error Mean       2.9011492
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     49.50000     Std Deviation           29.01149
+                                 Median   49.50000     Variance               841.66667
+                                 Mode       .          Range                   99.00000
+                                                       Interquartile Range     50.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   17.0622    Pr > |t|    <.0001
+                                    Sign           M      49.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      2475    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          99.0
+                                                 99%               98.5
+                                                 95%               94.5
+                                                 90%               89.5
+                                                 75% Q3            74.5
+                                                 50% Median        49.5
+                                                 25% Q1            24.5
+                                                 10%                9.5
+                                                 5%                 4.5
+                                                 1%                 0.5
+                                                 0% Min             0.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0        1           95       96
+                                              1        2           96       97
+                                              2        3           97       98
+                                              3        4           98       99
+                                              4        5           99      100
+
+
+                                   Histogram of Queue Size for Current Ramp (2 Lanes)                                  2
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Arrivals
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     0.21    Sum Observations            21
+                            Std Deviation      0.40936018    Variance            0.16757576
+                            Skewness           1.44576039    Kurtosis             0.0916524
+                            Uncorrected SS             21    Corrected SS             16.59
+                            Coeff Variation    194.933419    Std Error Mean      0.04093602
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.210000     Std Deviation            0.40936
+                                 Median   0.000000     Variance                 0.16758
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.129957    Pr > |t|    <.0001
+                                    Sign           M      10.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     115.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  1
+                                                 90%                  1
+                                                 75% Q3               0
+                                                 50% Median           0
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0      100            1       72
+                                              0       99            1       88
+                                              0       98            1       89
+                                              0       97            1       94
+                                              0       96            1       95
+
+
+                                   Histogram of Queue Size for Current Ramp (2 Lanes)                                  3
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Departures
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     0.12    Sum Observations            12
+                            Std Deviation      0.35618631    Variance            0.12686869
+                            Skewness           3.03488002    Kurtosis            9.24717208
+                            Uncorrected SS             14    Corrected SS             12.56
+                            Coeff Variation    296.821924    Std Error Mean      0.03561863
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.120000     Std Deviation            0.35619
+                                 Median   0.000000     Variance                 0.12687
+                                 Mode     0.000000     Range                    2.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.369023    Pr > |t|    0.0011
+                                    Sign           M       5.5    Pr >= |M|   0.0010
+                                    Signed Rank    S        33    Pr >= |S|   0.0010
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           2.0
+                                                 99%                1.5
+                                                 95%                1.0
+                                                 90%                1.0
+                                                 75% Q3             0.0
+                                                 50% Median         0.0
+                                                 25% Q1             0.0
+                                                 10%                0.0
+                                                 5%                 0.0
+                                                 1%                 0.0
+                                                 0% Min             0.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0      100            1       77
+                                              0       99            1       80
+                                              0       98            1       81
+                                              0       97            1       91
+                                              0       96            2       26
+
+
+                                   Histogram of Queue Size for Current Ramp (2 Lanes)                                  4
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Queue_Size
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     1.95    Sum Observations           195
+                            Std Deviation      1.30558242    Variance            1.70454545
+                            Skewness           0.37202882    Kurtosis             -0.113942
+                            Uncorrected SS            549    Corrected SS            168.75
+                            Coeff Variation    66.9529446    Std Error Mean      0.13055824
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1.950000     Std Deviation            1.30558
+                                 Median   2.000000     Variance                 1.70455
+                                 Mode     2.000000     Range                    5.00000
+                                                       Interquartile Range      2.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.93586    Pr > |t|    <.0001
+                                    Sign           M        42    Pr >= |M|   <.0001
+                                    Signed Rank    S      1785    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           5.0
+                                                 99%                5.0
+                                                 95%                4.5
+                                                 90%                4.0
+                                                 75% Q3             3.0
+                                                 50% Median         2.0
+                                                 25% Q1             1.0
+                                                 10%                0.0
+                                                 5%                 0.0
+                                                 1%                 0.0
+                                                 0% Min             0.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       93            5       72
+                                              0       92            5       73
+                                              0       87            5       74
+                                              0       86            5       75
+                                              0       85            5       76
+
+
+
+
+      Fitted Normal Distribution for Queue_Size
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu            1.95
+Std Dev     Sigma     1.305582
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.19472541   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.57322995   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    3.11533333   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000     -1.08724
+     5.0      0.00000     -0.19749
+    10.0      0.00000      0.27683
+    25.0      1.00000      1.06940
+    50.0      2.00000      1.95000
+    75.0      3.00000      2.83060
+    90.0      4.00000      3.62317
+    95.0      4.50000      4.09749
+    99.0      5.00000      4.98724
+
+                                  Histogram of Queue Size for Proposed Ramp (3 Lanes)                                  5
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Time
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     49.5    Sum Observations          4950
+                            Std Deviation       29.011492    Variance            841.666667
+                            Skewness                    0    Kurtosis                  -1.2
+                            Uncorrected SS         328350    Corrected SS             83325
+                            Coeff Variation    58.6090747    Std Error Mean       2.9011492
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     49.50000     Std Deviation           29.01149
+                                 Median   49.50000     Variance               841.66667
+                                 Mode       .          Range                   99.00000
+                                                       Interquartile Range     50.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   17.0622    Pr > |t|    <.0001
+                                    Sign           M      49.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      2475    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          99.0
+                                                 99%               98.5
+                                                 95%               94.5
+                                                 90%               89.5
+                                                 75% Q3            74.5
+                                                 50% Median        49.5
+                                                 25% Q1            24.5
+                                                 10%                9.5
+                                                 5%                 4.5
+                                                 1%                 0.5
+                                                 0% Min             0.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0        1           95       96
+                                              1        2           96       97
+                                              2        3           97       98
+                                              3        4           98       99
+                                              4        5           99      100
+
+
+                                  Histogram of Queue Size for Proposed Ramp (3 Lanes)                                  6
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Arrivals1
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     0.31    Sum Observations            31
+                            Std Deviation      0.63077634    Variance            0.39787879
+                            Skewness           2.84969363    Kurtosis            11.5043473
+                            Uncorrected SS             49    Corrected SS             39.39
+                            Coeff Variation    203.476238    Std Error Mean      0.06307763
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.310000     Std Deviation            0.63078
+                                 Median   0.000000     Variance                 0.39788
+                                 Mode     0.000000     Range                    4.00000
+                                                       Interquartile Range      0.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.914579    Pr > |t|    <.0001
+                                    Sign           M      12.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     162.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           4.0
+                                                 99%                3.0
+                                                 95%                1.0
+                                                 90%                1.0
+                                                 75% Q3             0.5
+                                                 50% Median         0.0
+                                                 25% Q1             0.0
+                                                 10%                0.0
+                                                 5%                 0.0
+                                                 1%                 0.0
+                                                 0% Min             0.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0      100            1       95
+                                              0       99            2       24
+                                              0       98            2       55
+                                              0       97            2       58
+                                              0       96            4       92
+
+
+                                  Histogram of Queue Size for Proposed Ramp (3 Lanes)                                  7
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Departures1
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     0.16    Sum Observations            16
+                            Std Deviation      0.41971611    Variance            0.17616162
+                            Skewness           2.67921217    Kurtosis            6.92061635
+                            Uncorrected SS             20    Corrected SS             17.44
+                            Coeff Variation    262.322571    Std Error Mean      0.04197161
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.160000     Std Deviation            0.41972
+                                 Median   0.000000     Variance                 0.17616
+                                 Mode     0.000000     Range                    2.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t    3.8121    Pr > |t|    0.0002
+                                    Sign           M         7    Pr >= |M|   0.0001
+                                    Signed Rank    S      52.5    Pr >= |S|   0.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             2
+                                                 99%                  2
+                                                 95%                  1
+                                                 90%                  1
+                                                 75% Q3               0
+                                                 50% Median           0
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0      100            1       66
+                                              0       99            1       97
+                                              0       96            1       98
+                                              0       95            2       39
+                                              0       94            2       67
+
+
+                                  Histogram of Queue Size for Proposed Ramp (3 Lanes)                                  8
+                                                                                   07:44 Monday, December 28, 2026
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Queue_Size1
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     2.03    Sum Observations           203
+                            Std Deviation      2.25386313    Variance            5.07989899
+                            Skewness           0.88559349    Kurtosis            -0.4737273
+                            Uncorrected SS            915    Corrected SS            502.91
+                            Coeff Variation     111.02774    Std Error Mean      0.22538631
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     2.030000     Std Deviation            2.25386
+                                 Median   1.000000     Variance                 5.07990
+                                 Mode     0.000000     Range                    7.00000
+                                                       Interquartile Range      4.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.006758    Pr > |t|    <.0001
+                                    Sign           M      31.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1008    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             7
+                                                 99%                  7
+                                                 95%                  7
+                                                 90%                  6
+                                                 75% Q3               4
+                                                 50% Median           1
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       91            7       28
+                                              0       90            7       29
+                                              0       89            7       30
+                                              0       86            7       31
+                                              0       85            7       32
+
+
+
+
+      Fitted Normal Distribution for Queue_Size1
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu            2.03
+Std Dev     Sigma     2.253863
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.23616201   Pr > D        <0.010
+Cramer-von Mises    W-Sq    1.05859906   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    6.35037846   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000     -3.21327
+     5.0      0.00000     -1.67727
+    10.0      0.00000     -0.85844
+    25.0      0.00000      0.50979
+    50.0      1.00000      2.03000
+    75.0      4.00000      3.55021
+    90.0      6.00000      4.91844
+    95.0      7.00000      5.73727
+    99.0      7.00000      7.27327
+
+
+
+
+      Fitted Exponential Distribution for Queue_Size1
+
+      Parameters for Exponential Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Threshold   Theta            0
+Scale       Sigma         2.03
+Mean                      2.03
+Std Dev                   2.03
+
+      Goodness-of-Fit Tests for Exponential Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D             0.37   Pr > D        <0.001
+Cramer-von Mises    W-Sq    2.02572347   Pr > W-Sq     <0.001
+Anderson-Darling    A-Sq    347.975252   Pr > A-Sq     <0.001
+
+      Quantiles for Exponential Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000      0.02040
+     5.0      0.00000      0.10413
+    10.0      0.00000      0.21388
+    25.0      0.00000      0.58399
+    50.0      1.00000      1.40709
+    75.0      4.00000      2.81418
+    90.0      6.00000      4.67425
+    95.0      7.00000      6.08134
+    99.0      7.00000      9.34850
+
