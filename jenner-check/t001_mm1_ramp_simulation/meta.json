@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mm1_ramp_simulation",
+  "source_file": "Queueing Model Simulation (Current and Proposed Solutions).sas",
+  "source_blob_sha": "849a4f904d683d5448889234b16f6c47296a3789",
+  "source_commit": "cea27d9f5059e5f202275e6d7a31bbd0b12d0f0a",
+  "notes": "PROC IML M/M/1 ramp simulation (2 vs 3 lanes) with SGPLOT and UNIVARIATE histograms; script unmodified, only autoexec caps rows at 100"
+}

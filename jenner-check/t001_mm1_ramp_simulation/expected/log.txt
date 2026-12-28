@@ -1,0 +1,167 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* ======================================================================================== */
+4          /*                       1 HR (60 MIN) SIMULATION OF PROPOSED SOLUTION                      */
+5          /* ======================================================================================== */
+6          PROC IML;
+7          start main;
+8          	/* Set seed */
+9          	call streaminit(123456789);
+10
+11         	/* Parameters */
+12         	* Arrival & Service;
+13         	lambda = 0.23;
+14         	mu1 = 0.11;
+15         	* No. of seconds in 60 minutes;
+16         	T = 60*60;
+17
+18
+19         /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+20         /*                            2 Lane Simulation (Current Ramp)                              */
+21         /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+22         	lanes = 2;
+23
+24         	/* Create matrix to store time, arrivals, departures, queue size */
+25         	ramp = j(T+1,4,0);
+26
+27         	/* 3600s simulation */
+28         	do i = 1 to T+1;
+29         		* Simulated arrivals and departures per second;
+30         		arrivals = rand("Poisson",lambda);
+31         		departures = rand("Poisson",(mu1*lanes));
+32
+33         		* Time;
+34         		ramp[i,1]=i-1;
+35         		/* Arrivals and Departures */
+36         		ramp[i,2]=arrivals;
+37         		ramp[i,3]=departures;
+38
+39         		* Queue Size;
+40         		if i = 1 then   	ramp[1,4]=max(ramp[i,2]-ramp[i,3],0);
+41         		else			ramp[i,4]=max((ramp[i-1,4]+(ramp[i,2]-ramp[i,3])),0);
+42
+43         		if ramp[i,4]=0 then 	ramp[i,3]=0;
+44         	end;
+45
+46
+47         /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+48         /*                         3 Lane Simulation (Proposed Solution)                            */
+49         /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+50         	lanes = 3;
+51
+52         	/* Create matrix to store time, arrivals, departures, queue size */
+53         	ramp1 = j(T+1,4,0);
+54
+55         	/* 3600s simulation */
+56         	do i = 1 to T+1;
+57         		* Simulated arrivals and departures per second;
+58         		arrivals = rand("Poisson",lambda);
+59         		departures = rand("Poisson",(mu1*lanes));
+60
+61         		* Time;
+62         		ramp1[i,1]=i-1;
+63         		/* Arrivals and Departures */
+64         		ramp1[i,2]=arrivals;
+65         		ramp1[i,3]=departures;
+66
+67         		* Queue Size;
+68         		if i = 1 then		ramp1[1,4]=max(ramp1[i,2]-ramp1[i,3],0);
+69         		else			ramp1[i,4]=max((ramp1[i-1,4]+(ramp1[i,2]-ramp1[i,3])),0);
+70
+71         		if ramp1[i,4]=0 then 	ramp1[i,3]=0;
+72         	end;
+73
+74         	/* Save results */
+75         	vars  = {"Time","Arrivals","Departures","Queue_Size"};
+76         	vars1 = {"Time","Arrivals1","Departures1","Queue_Size1"};
+77
+78         	/* 2 Lane Ramp */
+79         	create work.ramp from ramp[colname=vars];
+80         		append from ramp;
+81         	close work.ramp;
+82
+83         	/* 3 Lane Ramp */
+84         	create work.ramp1 from ramp1[colname=vars1];
+85         		append from ramp1;
+86         	close work.ramp1;
+87
+88         finish main;
+89         RUN;
+90
+91
+92         /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+93         /*                         Visualisation of Traffic Flow on Ramp                            */
+94         /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+95         /* Merge Datasets */
+96         DATA work.compare; merge work.ramp work.ramp1; RUN;
+
+NOTE: PROCEDURE IML used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+
+NOTE: There were 100 observations read from the data set WORK.RAMP.
+NOTE: There were 100 observations read from the data set WORK.RAMP1.
+NOTE: The data set WORK.COMPARE has 100 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+97
+98         /* Visualise */
+99         title1 "Comparison of Current and Proposed Ramp";
+100        title2 "2 Lanes vs 3 Lanes";
+101        PROC SGPLOT data=work.compare;
+102        	series x=Time y=Queue_Size  / name="ramp"
+103        				      legendlabel="2 Lane Ramp";
+104        	series x=Time y=Queue_Size1 / name="ramp1"
+105        				      legendlabel="3 Lane Ramp";
+106
+107        	xaxis 	label="Time (Minutes)" values=(0 to 3600 by 300)
+108        		valuesdisplay=("0" "5" "10" "15" "20" "25" "30" "35" "40" "45" "50" "55" "60")
+109        		grid;
+110        	yaxis 	label="Number of Vehicles" values=(0 to 90 by 5) grid;
+111
+112        	keylegend "ramp" "ramp1" / location=inside
+113        				   position=top;
+114        RUN;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+115
+116        /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+117        /*                           Statistics of Traffic Flow on Ramp                             */
+118        /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+119        /* 2 Lane Ramp - Current Ramp */
+120        title1 "Histogram of Queue Size for Current Ramp (2 Lanes)";
+121        PROC UNIVARIATE data = work.ramp;
+122        	histogram Queue_Size /	midpoints = 0 to 90 by 5
+123        				normal
+124        				kernel;
+125        RUN;
+NOTE: There were 100 observations read from the data set WORK.RAMP.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+126
+127        /* 3 Lane Ramp - Proposed Solution */
+128        title1 "Histogram of Queue Size for Proposed Ramp (3 Lanes)";
+129        PROC UNIVARIATE data = work.ramp1;
+130        	histogram Queue_Size1 /	midpoints = 0 to 12 by 1
+131        				normal
+132        				exponential;
+133        RUN;
+NOTE: There were 100 observations read from the data set WORK.RAMP1.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
